@@ -542,5 +542,4 @@ Your support helps make the project more visible and encourages further developm
 **AUREL Estates — Where Architecture Meets Experience.**
 
 *An editorial approach to discovering real estate.*
-
 </p>
