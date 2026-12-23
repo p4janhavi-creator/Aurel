@@ -16,12 +16,13 @@ The project focuses on transforming traditional property browsing into a cinemat
 ---
 
 
+
 ## 🎬 Website Showcase
 
 <p align="center">
   <a href="https://youtu.be/444aJ0OTH0c">
     <img
-      src="https://img.youtube.com/vi/444aJ0OTH0c/maxresdefault.jpg"
+      src="https://img.youtube.com/vi/444aJ0OTH0c/maxresdefault.jpg?v=2"
       alt="AUREL Estates — Website Implementation"
       width="90%"
     />
