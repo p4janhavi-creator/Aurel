@@ -1,0 +1,84 @@
+/* AUREL opening composition */
+.walk{height:290vh;background:#171918}
+.stage{background:#171918}
+.stage:before,.scene:before,.scene:after{display:none}
+.hero-scene{background:linear-gradient(180deg,#e0dcd2 0%,#d4d0c6 27%,#aaa79f 51%,#555550 76%,#171916 100%)!important}
+.hero-word{top:11.5vh;left:5.5vw;font:500 min(30vw,66vh)/.82 Playfair,Georgia,serif;letter-spacing:-.085em;color:#20221f}
+.hero-building{left:32.5%;bottom:0;width:34%;height:76%;transform:none;display:block}
+.hero-building img{width:100%;height:100%;object-fit:fill;filter:none;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 91%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 91%,transparent)}
+.hero-building:after{display:none}
+.stage .shade{z-index:3;background:linear-gradient(180deg,transparent 27%,rgba(18,20,18,.08) 44%,rgba(18,20,18,.52) 68%,rgba(18,20,18,.92) 100%)}
+.copy.c0{left:2.3vw;bottom:3vh;max-width:65vw;text-shadow:none}
+.copy.c0 h1{font-size:clamp(54px,5.9vw,112px);line-height:.94;letter-spacing:-.065em}
+.copy.c0 .lab{font-size:clamp(12px,1vw,18px);letter-spacing:.09em;text-transform:uppercase;margin-bottom:18px}
+.copy.c0 .row{margin-top:24px;gap:18px}
+.copy.c0 .btn{border-radius:3px;min-height:clamp(52px,4vw,76px);padding:8px 9px 8px clamp(16px,1.8vw,36px);font-size:clamp(14px,1.15vw,22px);gap:20px}
+.copy.c0 .btn i{border-radius:0;width:clamp(32px,2.6vw,50px);height:clamp(32px,2.6vw,50px)}
+.copy.c0 .btn:before{border-radius:0}
+.copy.c0 .gold{background:#b49d77;color:#171916}
+.copy.c0 .ghost{background:transparent;border-color:rgba(255,255,255,.7)}
+.pager{right:3.6vw;top:31%;display:block}
+.pager button{display:flex;align-items:center;justify-content:flex-end;gap:10px;font-size:15px}
+.pager button:after{content:"";display:block;width:22px;height:1px;background:currentColor}
+.pager li.on button:after{width:42px}
+.pager li:not(.on) button span{display:none}
+.hint{display:none}
+.hello-scene{background:var(--ivory)!important;display:grid;place-items:center}
+.stage{background:var(--ivory)}
+.hello-svg{width:96vw;height:84vh;max-width:none;max-height:none;z-index:3;overflow:visible;filter:none;pointer-events:none}
+.hello-script{stroke:#20221f;stroke-width:37;vector-effect:none;stroke-dasharray:1;stroke-dashoffset:1}
+.stage:not(.light) .pager,.stage:not(.light) .pager button{color:#20221f;text-shadow:none}
+@media(min-width:641px){
+ body.home-page:not(.menu-open) header#top-bar.at-opening{transform:translateY(-100%);transition:transform .3s}
+ body.home-page:not(.menu-open) header#top-bar.at-opening:focus-within,
+ body.home-page:not(.menu-open) header#top-bar.at-opening:hover{transform:none}
+}
+@media(max-width:860px){
+ .hero-word{top:15vh;left:4vw;font-size:30vw}
+ .hero-building{left:30%;width:43%;height:66%}
+ .copy.c0{left:4vw}
+ .hello-script{stroke-width:32}
+}
+@media(max-width:640px){
+ .walk{height:260vh}
+ .hero-word{top:17vh;left:3vw;font-size:30vw}
+ .hero-building{left:20%;width:65%;height:55%;bottom:12%}
+ .copy.c0{left:5vw;right:5vw;bottom:5vh;max-width:90vw}
+ .copy.c0 h1{font-size:clamp(39px,11vw,64px)}
+ .copy.c0 .row{gap:8px;margin-top:16px}
+ .copy.c0 .btn{font-size:12px;min-height:44px;padding:5px 5px 5px 12px;gap:8px}
+ .copy.c0 .btn i{width:27px;height:27px}
+ .hello-svg{width:98vw;height:65vh}
+ .hello-script{stroke-width:29}
+}
+@media(prefers-reduced-motion:reduce){
+ .walk{height:200vh!important}
+ .stage{position:relative;height:100vh;overflow:visible}
+ .stage .hero-scene,.stage .hello-scene{opacity:1;visibility:visible;transform:none;height:100vh}
+ .stage .hello-scene{top:100vh}
+ .stage .shade{height:100vh}
+ .hello-script{stroke-dashoffset:0!important}
+ .pager{display:none}
+}
+
+/* Match the navigation to the beige welcome and enquiry. */
+body.home-page.light-opening:not(.menu-open) header#top-bar{
+  background:rgba(244,240,232,.96);
+  color:#20221f;
+  border-bottom-color:rgba(32,34,31,.12);
+  box-shadow:none;
+}
+body.home-page.light-opening:not(.menu-open) .menu-btn{color:#20221f}
+body.home-page.light-opening:not(.menu-open) .header-enquire{
+  background:#20221f;color:#f4f0e8;border-color:#20221f;
+}
+
+/* The welcome is drawn once as the visitor reaches it. */
+.hello-scene .hello-script{
+  animation:none!important;
+  fill:none;
+  stroke-dashoffset:1;
+}
+@media(prefers-reduced-motion:reduce){
+  .hello-scene .hello-script{stroke-dashoffset:0!important}
+}
