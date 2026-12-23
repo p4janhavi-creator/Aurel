@@ -15,6 +15,33 @@ The project focuses on transforming traditional property browsing into a cinemat
 
 ---
 
+
+## 🎬 Website Showcase
+
+<p align="center">
+  <a href="https://youtu.be/444aJ0OTH0c">
+    <img
+      src="https://img.youtube.com/vi/444aJ0OTH0c/maxresdefault.jpg"
+      alt="AUREL Estates — Website Implementation"
+      width="90%"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <b>Watch the complete AUREL Estates experience</b>
+  <br/>
+  Explore the cinematic introduction, GSAP animations,
+  liquid navigation, property discovery and interactive pages.
+  <br/><br/>
+  <a href="https://youtu.be/444aJ0OTH0c">
+    ▶ WATCH IMPLEMENTATION VIDEO
+  </a>
+</p>
+
+---
+
+
 # 🎯 Project Highlights
 
 - 🏛️ Premium Editorial Real Estate Design
